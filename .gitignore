@@ -1,0 +1,8 @@
+.gradle/
+build/
+node_modules/
+dist/
+consumer-bridge/
+.idea/
+/.agent/
+/run/

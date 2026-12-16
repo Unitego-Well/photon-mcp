@@ -1,0 +1,53 @@
+{
+  "name": "photon-mcp",
+  "version": "1.0.0",
+  "description": "Standalone MCP bridge for Photon FX projects and preview control",
+  "type": "module",
+  "bin": {
+    "photon-mcp": "dist/cli.js"
+  },
+  "files": [
+    "dist/"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "lint": "tsc --noEmit",
+    "check:tools": "node scripts/check-effect-tools.mjs",
+    "check:runtime": "node scripts/check-effect-tools.mjs --runtime",
+    "check:authoring": "node scripts/check-effect-tools.mjs --authoring",
+    "check:animation": "node scripts/check-effect-tools.mjs --animation",
+    "reference:effects": "node scripts/create-reference-effects.mjs",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "photon",
+    "minecraft",
+    "mcp",
+    "neoforge",
+    "ldlib2"
+  ],
+  "license": "MIT OR Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Unitego-Well/photon-mcp",
+    "directory": "bridge"
+  },
+  "homepage": "https://github.com/Unitego-Well/photon-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/Unitego-Well/photon-mcp/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.30.1",
+    "zod": "3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.43",
+    "tsup": "8.5.1",
+    "typescript": "5.9.3",
+    "vitest": "3.2.7"
+  }
+}

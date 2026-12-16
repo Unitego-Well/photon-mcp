@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mixins]]
+config="photon_mcp.mixins.json"
+
+[[mods]]
+modId="photon_mcp"
+version="1.0.0"
+displayName="Photon MCP"
+authors="Unitego-Well"
+description="Local MCP adapter for Photon FX authoring and preview."
+
+[[dependencies.photon_mcp]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+side="CLIENT"
+
+[[dependencies.photon_mcp]]
+modId="photon"
+type="required"
+versionRange="[26.1.2.12,26.2)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.photon_mcp]]
+modId="ldlib2"
+type="required"
+versionRange="[26.1.2.49,26.2)"
+ordering="AFTER"
+side="CLIENT"
